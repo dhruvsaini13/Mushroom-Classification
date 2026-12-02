@@ -41,9 +41,8 @@ A binary classification project that predicts whether a mushroom is **edible** o
 Feature importance analysis showed that **odor** is by far the strongest predictor of edibility — mushrooms with certain odors (e.g. foul, fishy) are almost always poisonous, while odorless mushrooms are far more likely to be edible.
 
 ## 🚀 How to Run
-1. Open `Mushroom_Classification.ipynb` in Google Colab
-2. Upload your `kaggle.json` API key when prompted
-3. Run all cells sequentially
+1. pip install requirement.txt
+2. streamlit run app.py
 
 ## 📷 Visualizations Included
 - Class distribution (edible vs poisonous)
